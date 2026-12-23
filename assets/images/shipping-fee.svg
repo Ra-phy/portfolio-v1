@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 394" width="600" height="394" font-family="Arial, sans-serif" fill="#181828">
+    <defs><filter id="shadow" x="-60%" y="-40%" width="220%" height="200%"><feDropShadow dx="3" dy="18" stdDeviation="17" flood-color="#302256" flood-opacity=".16"/></filter>
+    <linearGradient id="ground" x2=".9" y2="1"><stop stop-color="#d2efe6"/><stop offset="1" stop-color="#92d5bf"/></linearGradient>
+    <linearGradient id="bottle"><stop stop-color="#efe0c8"/><stop offset=".09" stop-color="#fdfbf5"/><stop offset=".3" stop-color="#f5ce94"/><stop offset=".89" stop-color="#d88e3d"/><stop offset="1" stop-color="#ffefdc"/></linearGradient>
+    <g id="rack">
+    <rect width="200" height="150" fill="#f0efec" rx="7"/>
+    <ellipse cx="104" cy="133" rx="73" ry="8" fill="#d8d4ce"/>
+    <g fill="#b6b6b6" stroke="#3f4044" stroke-width="3">
+      <path d="M44 132V16h98v116M65 119V9h98v112M44 16 65 9m77 7 21-7" fill="none"/>
+      <path id="shelf" d="M44 33h98l21-9H65Z" fill="#aaa" stroke-width="1.8"/>
+      <use href="#shelf" y="23"/><use href="#shelf" y="46"/><use href="#shelf" y="69"/><use href="#shelf" y="92"/>
+    </g>
+    <defs><g id="shoe"><path d="M0 16Q0 12 10 11L16 5 25 9 30 6 33 16Z" fill="#30303a"/><path d="M0 16h33" stroke="#fcfcfc" stroke-width="3"/></g></defs>
+    <use href="#shoe" x="55" y="36"/><use href="#shoe" x="93" y="36"/><use href="#shoe" x="65" y="82"/><use href="#shoe" x="103" y="82"/>
+  </g></defs>
+    <rect width="600" height="394" fill="url(#ground)"/>
+    <g fill="none" stroke="white" stroke-width="1.3" opacity=".45"><circle cx="491" cy="85" r="240"/><circle cx="491" cy="85" r="274"/><circle cx="491" cy="85" r="305"/></g><g filter="url(#shadow)" transform="translate(147 45) rotate(6 160 143)">
+          <path fill="#fff" d="M0 18Q0 0 18 0H322Q340 0 340 18V343l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9l-10 -9 -10 9Z"/>
+          <text x="29" y="52" font-size="27" font-weight="bold">Checkout</text>
+          <rect x="29" y="79" width="69" height="75" rx="10" fill="#f4eee7"/>
+          <rect x="55" y="86" width="18" height="17" fill="#20202a"/><rect x="43" y="103" width="42" height="42" fill="url(#bottle)" rx="4"/><rect x="51" y="113" width="26" height="16" fill="white"/>
+          <text x="117" y="118" font-size="19" font-weight="bold">Eau de parfum</text><rect x="117" y="130" width="71" height="9" rx="5" fill="#dedde2"/>
+          <path d="M28 180h284M28 255h284" stroke="#dddfe4" stroke-width="2"/>
+          <text x="29" y="224" font-size="20">Shipping</text><text x="308" y="224" font-size="21" text-anchor="end" font-weight="bold" fill="#087758">Free</text>
+          <rect x="29" y="284" width="72" height="12" rx="5" fill="#dedde2"/><rect x="231" y="284" width="82" height="12" rx="5" fill="#dedde2"/></g>
+          <g transform="translate(121 208) rotate(-8)" filter="url(#shadow)"><circle r="53" fill="#fbfffd"/><circle r="42" fill="#0d8866"/><path d="m-18 1 13 13L19-13" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" fill="none"/></g></svg>

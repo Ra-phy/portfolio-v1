@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150"><g id="rack">
+    <rect width="200" height="150" fill="#f0efec" rx="7"/>
+    <ellipse cx="104" cy="133" rx="73" ry="8" fill="#d8d4ce"/>
+    <g fill="#b6b6b6" stroke="#3f4044" stroke-width="3">
+      <path d="M44 132V16h98v116M65 119V9h98v112M44 16 65 9m77 7 21-7" fill="none"/>
+      <path id="shelf" d="M44 33h98l21-9H65Z" fill="#aaa" stroke-width="1.8"/>
+      <use href="#shelf" y="23"/><use href="#shelf" y="46"/><use href="#shelf" y="69"/><use href="#shelf" y="92"/>
+    </g>
+    <defs><g id="shoe"><path d="M0 16Q0 12 10 11L16 5 25 9 30 6 33 16Z" fill="#30303a"/><path d="M0 16h33" stroke="#fcfcfc" stroke-width="3"/></g></defs>
+    <use href="#shoe" x="55" y="36"/><use href="#shoe" x="93" y="36"/><use href="#shoe" x="65" y="82"/><use href="#shoe" x="103" y="82"/>
+  </g></svg>
